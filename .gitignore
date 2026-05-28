@@ -1,0 +1,18 @@
+# Dependencies & build artifacts
+node_modules/
+pose-debug-ui/node_modules/
+pose-debug-ui/dist/
+.build/
+**/.build/
+*.tsbuildinfo
+
+# OS & IDE
+.DS_Store
+.idea/
+.vscode/
+*.xcworkspace
+*.xcodeproj
+
+# Env & secrets
+.env
+.env.*

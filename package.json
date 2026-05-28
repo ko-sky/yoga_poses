@@ -1,0 +1,17 @@
+{
+  "name": "pose-mapper",
+  "private": true,
+  "scripts": {
+    "server": "cd pose-debug-server && swift run",
+    "server:8001": "cd pose-debug-server && PORT=8001 swift run",
+    "ui": "cd pose-debug-ui && npm run dev",
+    "ui:8001": "cd pose-debug-ui && VITE_API_URL=http://localhost:8001 npm run dev",
+    "start": "concurrently -n server,ui -c blue,green \"cd pose-debug-server && swift run\" \"cd pose-debug-ui && npm run dev\"",
+    "start:8001": "concurrently -n server,ui -c blue,green \"cd pose-debug-server && PORT=8001 swift run\" \"cd pose-debug-ui && VITE_API_URL=http://localhost:8001 npm run dev\"",
+    "kill-ports": "lsof -ti :8000 | xargs kill -9 2>/dev/null; lsof -ti :8001 | xargs kill -9 2>/dev/null; echo Ports cleared",
+    "restart": "npm run kill-ports && sleep 2 && npm run start:8001"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

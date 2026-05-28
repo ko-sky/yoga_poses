@@ -1,0 +1,28 @@
+{
+  "poseId": "warrior_2_vision",
+  "landmarks": {
+    "nose": [0.555, 0.146],
+    "right_eye": [0.546, 0.129],
+    "right_ear": [0.504, 0.143],
+    "neck": [0.502, 0.261],
+    "left_shoulder": [0.562, 0.269],
+    "right_shoulder": [0.442, 0.254],
+    "left_elbow": [0.673, 0.230],
+    "right_elbow": [0.337, 0.235],
+    "left_wrist": [0.776, 0.229],
+    "right_wrist": [0.229, 0.235],
+    "root": [0.498, 0.573],
+    "left_hip": [0.530, 0.578],
+    "right_hip": [0.467, 0.568],
+    "left_knee": [0.675, 0.633],
+    "right_knee": [0.351, 0.744],
+    "left_ankle": [0.684, 0.899],
+    "right_ankle": [0.216, 0.903]
+  },
+  "requiredAngles": {
+    "leftElbow": { "target": 180, "tolerance": 12 },
+    "rightElbow": { "target": 180, "tolerance": 12 },
+    "leftKnee": { "target": 90, "tolerance": 15 },
+    "rightKnee": { "target": 175, "tolerance": 10 }
+  }
+}

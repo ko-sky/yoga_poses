@@ -1,0 +1,23 @@
+{
+  "frameId": 1,
+  "timestampMs": 1773990649744,
+  "landmarks": [
+    {"name": "nose", "x": 0.555, "y": 0.146, "z": 0, "visibility": 0.86},
+    {"name": "right_eye", "x": 0.546, "y": 0.129, "z": 0, "visibility": 0.90},
+    {"name": "right_ear", "x": 0.504, "y": 0.143, "z": 0, "visibility": 0.85},
+    {"name": "neck", "x": 0.502, "y": 0.261, "z": 0, "visibility": 0.72},
+    {"name": "left_shoulder", "x": 0.562, "y": 0.269, "z": 0, "visibility": 0.68},
+    {"name": "right_shoulder", "x": 0.442, "y": 0.254, "z": 0, "visibility": 0.77},
+    {"name": "left_elbow", "x": 0.673, "y": 0.230, "z": 0, "visibility": 0.81},
+    {"name": "right_elbow", "x": 0.337, "y": 0.235, "z": 0, "visibility": 0.85},
+    {"name": "left_wrist", "x": 0.776, "y": 0.229, "z": 0, "visibility": 0.77},
+    {"name": "right_wrist", "x": 0.229, "y": 0.235, "z": 0, "visibility": 0.88},
+    {"name": "root", "x": 0.498, "y": 0.573, "z": 0, "visibility": 0.63},
+    {"name": "left_hip", "x": 0.530, "y": 0.578, "z": 0, "visibility": 0.67},
+    {"name": "right_hip", "x": 0.467, "y": 0.568, "z": 0, "visibility": 0.60},
+    {"name": "left_knee", "x": 0.675, "y": 0.633, "z": 0, "visibility": 0.78},
+    {"name": "right_knee", "x": 0.351, "y": 0.744, "z": 0, "visibility": 0.71},
+    {"name": "left_ankle", "x": 0.684, "y": 0.899, "z": 0, "visibility": 0.76},
+    {"name": "right_ankle", "x": 0.216, "y": 0.903, "z": 0, "visibility": 0.84}
+  ]
+}
